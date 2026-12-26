@@ -1,1 +1,2 @@
 ghcr.io/lakr233/assppweb:latest
+--platform=linux/amd64 onlyoffice/documentserver:10.0.0.1
